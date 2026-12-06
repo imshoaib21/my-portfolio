@@ -1355,3 +1355,38 @@ footer {background:#07121f}
     margin-right: 8px;
     flex-shrink: 0;
 }
+/* Certificate buttons in the Experience section */
+.experience-card .certificate-link,
+.experience-card .certificate-link:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 10px 16px;
+
+  background: #103442;
+  border: 1px solid #287080;
+  border-radius: 10px;
+  color: #88ece8;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.experience-card .certificate-link:hover {
+  background: #184858;
+  border-color: #47d9d1;
+  color: #ffffff;
+}
+
+.experience-card .certificate-link:focus-visible {
+  outline: 2px solid #88ece8;
+  outline-offset: 3px;
+}
